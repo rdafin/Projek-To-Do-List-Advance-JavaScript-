@@ -1,55 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>To-Do List</title>
-    
-    <!-- CSS -->
-    <link rel="stylesheet" href="style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TO-DO List</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <!-- Container -->
-    <div id="todo-container"> 
-
-        <!-- Header -->
-        <div id="header"> 
-            <h1>To Do List</h1>
-        </div>
-        
-        <!-- Create input box -->
-         <div id="todo-form">
-            <input
-            type="text"
-            class="input-item"
-            name="input_box"
-            id="input-box"
-            placeholder="Masukkan Teks"
-            />
-            
-            <!-- add Button -->
-            <button id="input-botton" onclick="MasukkanTeks()">Tambahkan</button> 
-         </div>
-
-         <!-- Taks List -->
-         <h2>List Task</h2>
-         <ul id="list-container"></ul>
-
-         <hr />
-         <!-- Taks list counter -->
-          <div class="counter-container">
-            <div id="task-counters">
-                Completed: <span id="completed-counter">0</span> | Uncompleted:
-                <span id="uncompleted-counter">0</span>
-            </div>
-          </div>
-        
+  <div id="todo-container">
+    <div id="header">
+      <h1>To-Do List</h1>
     </div>
-
-    <!-- JS -->
-    <script src="script.js"></script> 
-
     
+    <input type="text" id="input-box" placeholder="Add a new task">
+    <button id="input-button" onclick="addTask()">Add</button>
+    
+    <h2>Task List</h2>
+    <ul id="list-container">
+      <!-- Task items akan muncul di sini secara dinamis -->
+    </ul>
+    
+    <hr>
+    <div id="counter-container">
+      Completed: <span id="completed-counter">0</span> | Uncompleted: <span id="uncompleted-counter">0</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
+</html>
